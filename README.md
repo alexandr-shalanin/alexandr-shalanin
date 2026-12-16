@@ -18,7 +18,7 @@
 
  ───────────────────────────────────────────
 
- now   lunne-ai
+ now   hermes-redesign
  web   <a href="https://alexandr-shalanin.github.io">alexandr-shalanin.github.io</a>
 
  professional prompt engineer™
